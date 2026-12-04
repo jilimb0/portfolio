@@ -108,17 +108,17 @@ export function EcosystemFloorplanView() {
 
   if (loading) {
     return (
-      <section role="status" aria-busy="true" aria-label="Ecosystem Map">
+      <div role="status" aria-busy="true" aria-label="Ecosystem Map">
         <p>Loading ecosystem architecture map...</p>
-      </section>
+      </div>
     )
   }
 
   if (error) {
     return (
-      <section role="alert" aria-label="Ecosystem Map Error">
+      <div role="alert" aria-label="Ecosystem Map Error">
         <p>{error}</p>
-      </section>
+      </div>
     )
   }
 

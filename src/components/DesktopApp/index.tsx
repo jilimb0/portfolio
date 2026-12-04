@@ -768,11 +768,7 @@ export default function DesktopApp() {
             style={{ animationDelay: `${idx * 55}ms` }}
             onClick={() => openTile(tile.id)}
           >
-            <img
-              className={s.mobileProjectThumb}
-              src={tile.icon}
-              alt={tile.name}
-            />
+            <img className={s.mobileProjectThumb} src={tile.icon} alt="" />
             <div className={s.mobileProjectInfo}>
               <p className={s.mobileProjectName}>{tile.name}</p>
               {tile.category && (

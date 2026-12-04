@@ -115,7 +115,7 @@ export function SpotlightModal({
                 <div className="flex items-center gap-3 min-w-0">
                   <img
                     src={tile.icon}
-                    alt={tile.name}
+                    alt=""
                     className="w-8 h-8 rounded-lg object-contain bg-slate-800 p-1 shrink-0"
                   />
                   <div className="min-w-0">
