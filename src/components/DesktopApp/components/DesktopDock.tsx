@@ -17,7 +17,7 @@ export default function DesktopDock({
   const itemRefs = useRef<(HTMLButtonElement | null)[]>([])
 
   return (
-    <footer
+    <div
       className={`${s.dock} ${mouseX === null ? s.dockIdle : ""}`}
       role="toolbar"
       aria-label="Application dock"
@@ -84,6 +84,6 @@ export default function DesktopDock({
           </Fragment>
         )
       })}
-    </footer>
+    </div>
   )
 }
