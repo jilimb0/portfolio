@@ -96,7 +96,7 @@ export default function AppWindow({ tile, onClose }: AppWindowProps) {
         onClick={onClose}
         aria-label="Close window"
       />
-      <article
+      <div
         className={s.window}
         role="dialog"
         aria-label={`${tile.name} window`}
@@ -289,7 +289,7 @@ export default function AppWindow({ tile, onClose }: AppWindowProps) {
             </div>
           </div>
         </div>
-      </article>
+      </div>
     </section>
   )
 }
