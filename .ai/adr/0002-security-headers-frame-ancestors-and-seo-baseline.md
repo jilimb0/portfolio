@@ -22,7 +22,7 @@ The portfolio operates simultaneously as a standalone browser destination and as
 ## Imperative Constraints for AI Agents (MUST / MUST NOT)
 - **MUST:** Restrict `frame-ancestors` in `netlify.toml` exclusively to `'self'` and `https://web.telegram.org https://*.telegram.org`.
 - **MUST:** Ensure all external links (`target="_blank"`) across all components and static HTML strictly include `rel="noopener noreferrer"`.
-- **MUST:** Maintain the canonical domain `https://maksympanasenko.netlify.app/` across all meta tags, Schema.org IDs, and `sitemap.xml`.
+- **MUST:** Maintain the canonical domain `https://os.ofmaos.com/` across all meta tags, Schema.org IDs, and `sitemap.xml` (replacing the legacy `maksympanasenko.netlify.app` canonical).
 - **MUST NOT:** Never configure `frame-ancestors *` or allow arbitrary third-party embedding.
 - **DO NOT RE-INTRODUCE:** Raw `target="_blank"` without `rel="noopener noreferrer"`, unvalidated iframe origins, or missing CSR noscript text.
 

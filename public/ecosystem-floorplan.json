@@ -113,6 +113,11 @@
       "repoId": "readmd",
       "commitSha": null,
       "framework": "services"
+    },
+    {
+      "repoId": "ofmaos-web",
+      "commitSha": null,
+      "framework": "showcase"
     }
   ],
   "nodes": [
@@ -446,7 +451,21 @@
       "plainTitle": "portfolio",
       "plainSummary": "portfolio (showcase) — macOS-style showcase",
       "filePath": "portfolio",
-      "httpRoute": "https://portfolio-jilimb0.netlify.app",
+      "httpRoute": "https://os.ofmaos.com",
+      "changedInLastCommit": true,
+      "findingCountCritical": 0,
+      "findingCountHigh": 0
+    },
+    {
+      "id": "repo:ofmaos-web",
+      "repoId": "ofmaos-web",
+      "parentId": "domain:showcase",
+      "kind": "repo",
+      "technicalName": "ofmaos-web",
+      "plainTitle": "ofmaos-web",
+      "plainSummary": "ofmaos-web (showcase) — Studio Hub & Paddle MoR legal baseline",
+      "filePath": "ofmaos-web",
+      "httpRoute": "https://ofmaos.com",
       "changedInLastCommit": true,
       "findingCountCritical": 0,
       "findingCountHigh": 0
@@ -591,6 +610,15 @@
       "id": "edge:reporadar->gavel",
       "sourceNodeId": "repo:reporadar",
       "targetNodeId": "repo:gavel",
+      "kind": "import",
+      "isCrossRepo": true,
+      "confidenceBps": 10000,
+      "verifiedByContract": true
+    },
+    {
+      "id": "edge:ofmaos-web->portfolio",
+      "sourceNodeId": "repo:ofmaos-web",
+      "targetNodeId": "repo:portfolio",
       "kind": "import",
       "isCrossRepo": true,
       "confidenceBps": 10000,

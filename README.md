@@ -3,7 +3,7 @@
 
 A premium, interactive desktop environment portfolio built with **React** and **CSS Modules**. It simulates a macOS desktop experience, featuring draggable icons, responsive grid snapping, an animated dock, and live interactive project windows using iframe embeds.
 
-Live Deployed URL: **[maksympanasenko.netlify.app](https://maksympanasenko.netlify.app)**
+Live Deployed URL: **[os.ofmaos.com](https://os.ofmaos.com)** (part of **[ofmaos.com](https://ofmaos.com)**)
 
 ---
 

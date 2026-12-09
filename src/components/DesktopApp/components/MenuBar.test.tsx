@@ -32,11 +32,15 @@ describe("MenuBar", () => {
     expect(screen.getByText("Window")).toBeTruthy()
   })
 
-  it("renders contact links", () => {
+  it("renders contact links including Ofmaos Studio Hub with safe external attributes", () => {
     render(<MenuBar {...createProps()} />)
     for (const label of CONTACT_LINKS) {
       expect(screen.getByText(label)).toBeTruthy()
     }
+    const ofmaosLink = screen.getByRole("link", { name: "Ofmaos" })
+    expect(ofmaosLink.getAttribute("href")).toBe("https://ofmaos.com")
+    expect(ofmaosLink.getAttribute("target")).toBe("_blank")
+    expect(ofmaosLink.getAttribute("rel")).toBe("noopener noreferrer")
   })
 
   it("renders the apple logo button with About Me aria-label", () => {

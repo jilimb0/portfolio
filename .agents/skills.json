@@ -1,0 +1,6 @@
+{
+  "entries": [
+    { "path": "~/.gemini/config/plugins/netlify/skills" },
+    { "path": "~/.gemini/config/plugins/figma/skills" }
+  ]
+}

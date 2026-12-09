@@ -14,11 +14,11 @@ describe("EcosystemFloorplanView", () => {
     )
   })
 
-  it("renders all 22 ecosystem projects, Plain/Architect switcher, and domain multi-zoom", async () => {
+  it("renders all 23 ecosystem projects, Plain/Architect switcher, and domain multi-zoom", async () => {
     render(<EcosystemFloorplanView />)
 
     await waitFor(() => {
-      expect(screen.getByText(/22 projects/i)).toBeTruthy()
+      expect(screen.getByText(/23 projects/i)).toBeTruthy()
     })
 
     expect(screen.getByText("GateBar")).toBeTruthy()

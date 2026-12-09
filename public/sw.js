@@ -1,13 +1,14 @@
 // See .ai/adr/0001-pwa-service-worker-cache-and-projects-yaml-alignment.md
 // See .ai/adr/0003-ecosystem-architecture-floorplan-and-sw-v3.md
-const CACHE_NAME = "portfolio-static-v4"
-const RUNTIME_CACHE = "portfolio-runtime-v4"
+const CACHE_NAME = "portfolio-static-v5"
+const RUNTIME_CACHE = "portfolio-runtime-v5"
 
 const PRECACHE_URLS = [
   "/",
   "/index.html",
   "/manifest.json",
   "/ecosystem-floorplan.json",
+  "/llms.txt",
   "/logo.webp",
   "/og-preview.png",
   "/robots.txt",

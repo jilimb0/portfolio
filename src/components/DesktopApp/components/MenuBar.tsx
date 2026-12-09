@@ -28,6 +28,12 @@ const FILTER_OPTIONS: ProjectFilter[] = [
 
 const CONTACT_LINKS = [
   {
+    id: "ofmaos",
+    label: "Ofmaos",
+    href: "https://ofmaos.com",
+    title: "Ofmaos Studio Hub (ofmaos.com)",
+  },
+  {
     id: "telegram",
     label: "Telegram",
     href: "https://t.me/MaksymOp",

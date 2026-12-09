@@ -11,9 +11,10 @@ describe("Service Worker & Edge Caching Configuration", () => {
     const swPath = join(ROOT, "public/sw.js")
     const swContent = readFileSync(swPath, "utf-8")
 
-    expect(swContent).toContain("portfolio-static-v4")
-    expect(swContent).toContain("portfolio-runtime-v4")
+    expect(swContent).toContain("portfolio-static-v5")
+    expect(swContent).toContain("portfolio-runtime-v5")
     expect(swContent).toContain("/ecosystem-floorplan.json")
+    expect(swContent).toContain("/llms.txt")
     expect(swContent).toContain('request.mode === "navigate"')
     expect(swContent).toContain('url.pathname.startsWith("/assets/")')
   })
@@ -36,5 +37,20 @@ describe("Service Worker & Edge Caching Configuration", () => {
     const indexContent = readFileSync(indexPath, "utf-8")
 
     expect(indexContent).toContain('rel="preload" href="/logo.webp" as="image"')
+  })
+
+  it("uses canonical https://os.ofmaos.com across SEO metadata and removes legacy domain", () => {
+    const filesToCheck = [
+      "index.html",
+      "public/sitemap.xml",
+      "public/robots.txt",
+      "public/llms.txt",
+    ]
+
+    for (const relPath of filesToCheck) {
+      const content = readFileSync(join(ROOT, relPath), "utf-8")
+      expect(content).toContain("os.ofmaos.com")
+      expect(content).not.toContain("maksympanasenko.netlify.app")
+    }
   })
 })

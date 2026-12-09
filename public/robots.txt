@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://maksympanasenko.netlify.app/sitemap.xml
+Sitemap: https://os.ofmaos.com/sitemap.xml
