@@ -1,13 +1,13 @@
 # llms.txt
 
-Maksym Opanasenko (os.ofmaos.com) — Interactive OS & 22-Project Architecture Map
+Maksym Opanasenko (os.ofmaos.com) — Interactive OS & 24-Project Architecture Map
 
 Maksym Opanasenko (os.ofmaos.com) is the interactive macOS-style showcase and 22-project Ecosystem Floorplan for Ofmaos Studio (https://ofmaos.com), featuring TypeScript, React, Vite, Node.js, and Local-First systems.
 
 ## Studio & Showcase Map
 
 - [Ofmaos Studio Hub](https://ofmaos.com): Official studio hub, product catalog, and legal/commercial portal.
-- [Interactive OS & 22-Project Floorplan](https://os.ofmaos.com): Live macOS-style desktop showcase (`Plain` / `Architect` topology map, interactive windows, terminal, and spotlight search).
+- [Interactive OS & 24-Project Floorplan](https://os.ofmaos.com): Live macOS-style desktop showcase (`Plain` / `Architect` topology map, interactive windows, terminal, and spotlight search).
 
 ## Key Projects
 
