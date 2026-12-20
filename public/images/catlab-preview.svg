@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Catlab POS Preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect x="64" y="64" width="1072" height="772" rx="28" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <rect x="64" y="64" width="1072" height="72" rx="28" fill="#1e293b"/>
+  <circle cx="112" cy="100" r="10" fill="#ef4444"/>
+  <circle cx="144" cy="100" r="10" fill="#f59e0b"/>
+  <circle cx="176" cy="100" r="10" fill="#10b981"/>
+  <text x="220" y="107" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="600">C&amp;T Lab POS — Offline-First Retail Terminal</text>
+  <rect x="104" y="176" width="640" height="616" rx="18" fill="#0b1220" stroke="#1e293b" stroke-width="2"/>
+  <rect x="132" y="208" width="180" height="120" rx="14" fill="#1e293b"/>
+  <text x="152" y="256" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Flat White</text>
+  <text x="152" y="292" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="18">9.50 GEL</text>
+  <rect x="334" y="208" width="180" height="120" rx="14" fill="#1e293b"/>
+  <text x="354" y="256" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="20" font-weight="700">V60 Filter</text>
+  <text x="354" y="292" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="18">11.00 GEL</text>
+  <rect x="536" y="208" width="180" height="120" rx="14" fill="#1e293b"/>
+  <text x="556" y="256" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Matcha</text>
+  <text x="556" y="292" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="18">12.00 GEL</text>
+  <rect x="132" y="360" width="584" height="180" rx="16" fill="#111c33" stroke="#1d4ed8" stroke-opacity="0.4"/>
+  <text x="160" y="408" fill="#93c5fd" font-family="ui-monospace, monospace" font-size="18">SYNC STATUS: ONLINE · IDB QUEUE: 0 PENDING</text>
+  <text x="160" y="454" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="24" font-weight="600">200+ Daily Checkouts · 2 Branches</text>
+  <text x="160" y="496" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="18">PostgreSQL · Drizzle ORM · Telegram Stars Tips</text>
+  <rect x="772" y="176" width="324" height="616" rx="18" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="804" y="224" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Active Order #408</text>
+  <line x1="804" y1="248" x2="1064" y2="248" stroke="#334155"/>
+  <text x="804" y="292" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="18">1x Flat White</text>
+  <text x="990" y="292" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="18">9.50</text>
+  <text x="804" y="332" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="18">1x Croissant</text>
+  <text x="990" y="332" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="18">7.50</text>
+  <rect x="804" y="688" width="260" height="64" rx="14" fill="url(#accent)"/>
+  <text x="866" y="728" fill="#0f172a" font-family="system-ui, sans-serif" font-size="22" font-weight="800">Charge 17.00</text>
+</svg>

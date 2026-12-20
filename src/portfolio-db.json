@@ -15,7 +15,7 @@
     "role": "Full-stack Engineer: Architected PostgreSQL database model (15 tables), integrated receipt printing APIs, built real-time order cashier frontend.",
     "challenges": "Implementing robust offline support so checkouts function during internet drops, and auto-syncing local cached sales queues on connection restoration.",
     "outcome": "Deployed across 2 retail branches processing 200+ daily checkouts. 99.9% analytics sync uptime. Zero data loss incidents in 6 months of production.",
-    "iconUrl": "https://mini.s-shot.ru/1200x900/JPEG/1200/Z100/?https://catlab-pos.vercel.app/",
+    "iconUrl": "/images/catlab-preview.svg",
     "iconPosition": "top center",
     "link": "https://catlab-pos.vercel.app/",
     "embedBlocked": true
