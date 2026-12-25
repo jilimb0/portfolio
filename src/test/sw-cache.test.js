@@ -53,4 +53,13 @@ describe("Service Worker & Edge Caching Configuration", () => {
       expect(content).not.toContain("maksympanasenko.netlify.app")
     }
   })
+
+  it("lets pages connect to and load images from this site only", () => {
+    const tomlContent = readFileSync(join(ROOT, "netlify.toml"), "utf-8")
+    const csp = tomlContent.match(/Content-Security-Policy = "([^"]+)"/)?.[1]
+    const directives = csp?.split(";").map((directive) => directive.trim())
+
+    expect(directives).toContain("connect-src 'self'")
+    expect(directives).toContain("img-src 'self' data:")
+  })
 })
