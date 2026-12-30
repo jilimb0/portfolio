@@ -138,7 +138,7 @@ export function EcosystemFloorplanView() {
         display: "flex",
         flexDirection: "column",
         gap: "0.75rem",
-        color: "var(--ucl-foreground, inherit)",
+        color: "var(--ucl-color-foreground, inherit)",
       }}
     >
       <div
@@ -220,9 +220,9 @@ export function EcosystemFloorplanView() {
               style={{
                 padding: "0.65rem",
                 border: isSelected
-                  ? "1px solid var(--ucl-primary, #60a5fa)"
-                  : "1px solid var(--ucl-border, rgba(255,255,255,0.14))",
-                background: "var(--ucl-surface, rgba(255,255,255,0.03))",
+                  ? "1px solid var(--ucl-color-primary, #60a5fa)"
+                  : "1px solid var(--ucl-color-border, rgba(255,255,255,0.14))",
+                background: "var(--ucl-color-card, rgba(255,255,255,0.03))",
                 display: "flex",
                 flexDirection: "column",
                 gap: "0.35rem",
@@ -268,7 +268,7 @@ export function EcosystemFloorplanView() {
           elevation="flat"
           style={{
             padding: "0.75rem",
-            border: "1px solid var(--ucl-border, rgba(255,255,255,0.18))",
+            border: "1px solid var(--ucl-color-border, rgba(255,255,255,0.18))",
           }}
         >
           <div style={{ fontWeight: 600, fontSize: "0.85rem" }}>

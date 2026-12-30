@@ -2,7 +2,7 @@
   "schemaTag": "gavel/floorplan@1",
   "mode": "as_built",
   "snapshotId": "56f16532bfcb61591722937da0462310ea40146b6cef3aeed265f112afa3664a",
-  "generatedAtIso": "2026-11-24T09:00:00.000Z",
+  "generatedAtIso": "2026-12-30T19:35:00.000Z",
   "repositories": [
     {
       "repoId": "ba",
@@ -118,6 +118,31 @@
       "repoId": "ofmaos-web",
       "commitSha": null,
       "framework": "showcase"
+    },
+    {
+      "repoId": "lumastage",
+      "commitSha": null,
+      "framework": "services"
+    },
+    {
+      "repoId": "local-cli",
+      "commitSha": null,
+      "framework": "services"
+    },
+    {
+      "repoId": "alias-deck",
+      "commitSha": null,
+      "framework": "services"
+    },
+    {
+      "repoId": "clarity-log",
+      "commitSha": null,
+      "framework": "lifestyle"
+    },
+    {
+      "repoId": "self-osint-cli",
+      "commitSha": null,
+      "framework": "lifestyle"
     }
   ],
   "nodes": [
@@ -495,6 +520,71 @@
       "changedInLastCommit": true,
       "findingCountCritical": 0,
       "findingCountHigh": 0
+    },
+    {
+      "id": "repo:lumastage",
+      "repoId": "lumastage",
+      "parentId": "domain:services",
+      "kind": "repo",
+      "technicalName": "services-and-apps/lumastage",
+      "plainTitle": "LumaStage",
+      "plainSummary": "LumaStage (services) — AI Design Variant Studio & APCA-W3 (0.0.98G-4g) contrast workbench + stdio MCP",
+      "filePath": "services-and-apps/lumastage",
+      "changedInLastCommit": true,
+      "findingCountCritical": 0,
+      "findingCountHigh": 0
+    },
+    {
+      "id": "repo:local-cli",
+      "repoId": "local-cli",
+      "parentId": "domain:services",
+      "kind": "repo",
+      "technicalName": "services-and-apps/local-cli",
+      "plainTitle": "local-cli",
+      "plainSummary": "local-cli (services) — Local-first CLI coding agent (Qwen4) with GateBar IPC and stdio MCP client",
+      "filePath": "services-and-apps/local-cli",
+      "changedInLastCommit": true,
+      "findingCountCritical": 0,
+      "findingCountHigh": 0
+    },
+    {
+      "id": "repo:alias-deck",
+      "repoId": "alias-deck",
+      "parentId": "domain:services",
+      "kind": "repo",
+      "technicalName": "services-and-apps/alias-deck",
+      "plainTitle": "AliasDeck",
+      "plainSummary": "AliasDeck (services) — Custom-dictionary Alias PWA & Telegram Mini App with offline extractor",
+      "filePath": "services-and-apps/alias-deck",
+      "changedInLastCommit": true,
+      "findingCountCritical": 0,
+      "findingCountHigh": 0
+    },
+    {
+      "id": "repo:clarity-log",
+      "repoId": "clarity-log",
+      "parentId": "domain:lifestyle",
+      "kind": "repo",
+      "technicalName": "lifestyle-productivity/clarity-log",
+      "plainTitle": "ClarityLog",
+      "plainSummary": "ClarityLog (lifestyle) — Zero-egress AES-256-GCM encrypted reality log and boundary toolkit",
+      "filePath": "lifestyle-productivity/clarity-log",
+      "changedInLastCommit": true,
+      "findingCountCritical": 0,
+      "findingCountHigh": 0
+    },
+    {
+      "id": "repo:self-osint-cli",
+      "repoId": "self-osint-cli",
+      "parentId": "domain:lifestyle",
+      "kind": "repo",
+      "technicalName": "lifestyle-productivity/self-osint-cli",
+      "plainTitle": "self-osint-cli",
+      "plainSummary": "self-osint-cli (lifestyle) — Single-binary Rust CLI for local EXIF/metadata stripping",
+      "filePath": "lifestyle-productivity/self-osint-cli",
+      "changedInLastCommit": false,
+      "findingCountCritical": 0,
+      "findingCountHigh": 0
     }
   ],
   "edges": [
@@ -622,6 +712,69 @@
       "kind": "import",
       "isCrossRepo": true,
       "confidenceBps": 10000,
+      "verifiedByContract": true
+    },
+    {
+      "id": "edge:local-cli->gatebar",
+      "sourceNodeId": "repo:local-cli",
+      "targetNodeId": "repo:gatebar",
+      "kind": "local_ipc",
+      "isCrossRepo": true,
+      "confidenceBps": 9500,
+      "verifiedByContract": true
+    },
+    {
+      "id": "edge:lumastage->uilibrary",
+      "sourceNodeId": "repo:lumastage",
+      "targetNodeId": "repo:uilibrary",
+      "kind": "import",
+      "isCrossRepo": true,
+      "confidenceBps": 10000,
+      "verifiedByContract": true
+    },
+    {
+      "id": "edge:create-ready-stack->lumastage",
+      "sourceNodeId": "repo:create-ready-stack",
+      "targetNodeId": "repo:lumastage",
+      "kind": "import",
+      "isCrossRepo": true,
+      "confidenceBps": 10000,
+      "verifiedByContract": true
+    },
+    {
+      "id": "edge:mypersfin->speech",
+      "sourceNodeId": "repo:mypersfin",
+      "targetNodeId": "repo:speech",
+      "kind": "http_call",
+      "isCrossRepo": true,
+      "confidenceBps": 9500,
+      "verifiedByContract": true
+    },
+    {
+      "id": "edge:feedflip->speech",
+      "sourceNodeId": "repo:feedflip",
+      "targetNodeId": "repo:speech",
+      "kind": "http_call",
+      "isCrossRepo": true,
+      "confidenceBps": 9500,
+      "verifiedByContract": true
+    },
+    {
+      "id": "edge:trader->speech",
+      "sourceNodeId": "repo:trader",
+      "targetNodeId": "repo:speech",
+      "kind": "http_call",
+      "isCrossRepo": true,
+      "confidenceBps": 9500,
+      "verifiedByContract": true
+    },
+    {
+      "id": "edge:alias-deck->ofmaos-web",
+      "sourceNodeId": "repo:alias-deck",
+      "targetNodeId": "repo:ofmaos-web",
+      "kind": "import",
+      "isCrossRepo": true,
+      "confidenceBps": 9000,
       "verifiedByContract": true
     }
   ],
